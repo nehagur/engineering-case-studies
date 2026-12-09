@@ -63,9 +63,11 @@ What began as an attempt to eliminate the recurring "What do you want to do?" co
 
 ### [The Woe Street Journal](case-studies/woe-street-journal.md)
 
-Sometimes life is so ridiculous that the only reasonable response is to establish an independent media organization dedicated to covering it.
+Sometimes life gets so ridiculous that the only reasonable response is to establish an independent media organization dedicated to covering it.
 
-The Woe Street Journal is a private satirical newspaper where my friends and I document our everyday grievances. There is something remarkably therapeutic about experiencing a minor inconvenience, writing about it, and subsequently being ridiculed by the very publication you founded.
+The Woe Street Journal is a private satirical newspaper where my friends and I document our everyday grievances. Writing about my grievances and subsequently being ridiculed by my own publication has proven remarkably effective at putting things into perspective.
+
+As founder, I maintain the infrastructure but enjoy no editorial immunity. I consider this a testament to the publication's independence.
 
 Unfortunately, independent journalism also requires database concurrency management, reliable notification delivery, and protection against automated login attacks.
 
