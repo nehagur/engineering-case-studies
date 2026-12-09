@@ -1,0 +1,5 @@
+.DS_Store
+.env*
+
+# Raw project notes stay local.
+notes/
