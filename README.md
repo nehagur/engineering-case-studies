@@ -1,11 +1,10 @@
 # Engineering Case Studies
 
-Product decisions, architecture, incidents and measurements from systems I designed and built on my own.
+Most of my projects begin with a minor inconvenience, an inside joke, or an unwillingness to accept an existing solution. They tend to end with considerably more infrastructure than originally anticipated.
 
 I mostly work on backend engineering, distributed systems and reliability, with occasional excursions into embedded systems for increasingly specific reasons.
 
 The product code lives in private repositories. This repo explains why I built each one the way I did, how it works, what broke, and what I'd change.
-
 
 ## Start here
 
@@ -45,3 +44,49 @@ Finds two people a fair place to meet, then tracks both live until they arrive. 
 - **Planned** means designed but not yet measured or built.
 
 Logs, hostnames and security details are left out or generalized where publishing them would weaken a running system.
+
+## Why I built these
+
+### [Syncopate](case-studies/syncopate.md)
+
+I love Spotify. My best friend loves Apple Music. We both love sharing music, but neither of us was particularly interested in switching platforms.
+
+Rather than conceding, I spent several months building a fault-tolerant, multi-provider playlist synchronization engine.
+
+In retrospect, switching platforms would have been considerably easier.
+
+### [Rendezvous](case-studies/rendezvous.md)
+
+My best friend and I love spending time together, but occasionally exhaust our collective ability to decide what to do or where to meet.
+
+What began as an attempt to eliminate the recurring "What do you want to do?" conversation eventually became an exploration of real-time distributed systems, geospatial indexing, location estimation, and network resilience.
+
+### [The Woe Street Journal](case-studies/woe-street-journal.md)
+
+Sometimes life is so ridiculous that the only reasonable response is to establish an independent media organization dedicated to covering it.
+
+The Woe Street Journal is a private satirical newspaper where my friends and I document our everyday grievances. There is something remarkably therapeutic about experiencing a minor inconvenience, writing about it, and subsequently being ridiculed by the very publication you founded.
+
+Unfortunately, independent journalism also requires database concurrency management, reliable notification delivery, and protection against automated login attacks.
+
+### [The Waka Flocka Bracelet](case-studies/waka-flocka-bracelet.md)
+
+My best friend wanted to dress as Waka Flocka Flame for Halloween. We identified a critical flaw in the execution: taking out a phone to manually initiate music playback would undermine the comedic timing.
+
+The proposed solution is a custom wearable that recognizes the *Flockaveli* album cover pose and automatically begins playing *No Hands*.
+
+The engineering requirements include gesture recognition, embedded audio playback, power management, and wearable hardware design.
+
+The product requirement is considerably simpler: the bit must land.
+
+### [BiteBox](case-studies/bitebox.md)
+
+I enjoy finding recipes through cooking videos. I do not enjoy repeatedly pausing them, taking screenshots of ingredient lists, or scrolling through captions to reconstruct a recipe.
+
+I built a system that extracts structured recipes directly from cooking videos, using existing captions where possible and falling back to transcription and language models when necessary.
+
+A small personal inconvenience became an exercise in resource-conscious API orchestration.
+
+---
+
+*Can you tell who my muse is?*
