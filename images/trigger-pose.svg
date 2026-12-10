@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" role="img" aria-labelledby="t d" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<title id="t">The trigger pose</title>
+<desc id="d">A front view of a figure with both hands raised beside the head, palms forward and fingers spread. A cuff on one wrist is labeled. The device triggers after a fast raise, with the wrist within 25 degrees of the calibrated pose and held still for 700 milliseconds.</desc>
+<rect width="720" height="420" rx="10" fill="#f4f3ee"/>
+<g stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path d="M166 420 V312 Q166 262 216 254 L254 246 H266 L304 254 Q354 262 354 312 V420 Z" fill="#2b2d2c"/>
+<rect x="242" y="200" width="36" height="56" fill="#2b2d2c"/>
+<ellipse cx="260" cy="158" rx="42" ry="53" fill="#2b2d2c" stroke="#f4f3ee" stroke-width="5"/>
+<path d="M192 284 L112 330 L148 176" stroke="#f4f3ee" stroke-width="42"/>
+<path d="M328 284 L408 330 L372 176" stroke="#f4f3ee" stroke-width="42"/>
+<path d="M192 284 L112 330 L148 176" stroke="#2b2d2c" stroke-width="32"/>
+<path d="M328 284 L408 330 L372 176" stroke="#2b2d2c" stroke-width="32"/>
+<circle cx="149" cy="160" r="17" fill="#2b2d2c"/><line x1="149" y1="160" x2="124.4" y2="128.5" stroke="#2b2d2c" stroke-width="10"/><line x1="149" y1="160" x2="136.0" y2="114.8" stroke="#2b2d2c" stroke-width="10"/><line x1="149" y1="160" x2="154.0" y2="112.3" stroke="#2b2d2c" stroke-width="10"/><line x1="149" y1="160" x2="168.7" y2="122.9" stroke="#2b2d2c" stroke-width="10"/><line x1="149" y1="160" x2="181.3" y2="149.5" stroke="#2b2d2c" stroke-width="10"/><circle cx="371" cy="160" r="17" fill="#2b2d2c"/><line x1="371" y1="160" x2="395.6" y2="128.5" stroke="#2b2d2c" stroke-width="10"/><line x1="371" y1="160" x2="384.0" y2="114.8" stroke="#2b2d2c" stroke-width="10"/><line x1="371" y1="160" x2="366.0" y2="112.3" stroke="#2b2d2c" stroke-width="10"/><line x1="371" y1="160" x2="351.3" y2="122.9" stroke="#2b2d2c" stroke-width="10"/><line x1="371" y1="160" x2="338.7" y2="149.5" stroke="#2b2d2c" stroke-width="10"/>
+<path d="M381 224 L387 248" stroke="#f4f3ee" stroke-width="46" stroke-linecap="butt"/>
+<path d="M382 227 L386.500 245" stroke="#2c6458" stroke-width="42" stroke-linecap="butt"/>
+<path d="M410 234 H478" stroke="#2c6458" stroke-width="2"/>
+</g>
+<g font-size="17" fill="#2b2d2c">
+<text x="488" y="240" font-weight="600" fill="#2c6458">The bracelet</text>
+<text x="488" y="76" font-weight="600">To trigger</text>
+<text x="488" y="106">1. Fast raise</text>
+<text x="488" y="132">2. Within 25° of the pose</text>
+<text x="488" y="158">3. Held still for 700 ms</text>
+<text x="488" y="300" font-weight="600">To stop</text>
+<text x="488" y="330">Shake the wrist</text>
+</g>
+</svg>

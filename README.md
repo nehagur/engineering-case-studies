@@ -85,13 +85,11 @@ Unfortunately, independent journalism also requires database concurrency managem
 
 My best friend wanted to dress as Waka Flocka Flame for Halloween. We identified a critical flaw in the execution: taking out a phone to manually initiate music playback would undermine the comedic timing.
 
-The proposed solution is a custom wearable that recognizes the *Flockaveli* album cover pose and automatically begins playing *No Hands*.
+The proposed solution is a custom wearable that recognizes the [*Flockaveli* album cover](https://en.wikipedia.org/wiki/Flockaveli) pose and automatically begins playing *No Hands*.
 
-For the uninitiated, this is the pose:
+<img src="images/trigger-pose.svg" width="600" alt="Diagram of the trigger pose: a figure with both hands raised beside the head, palms forward and fingers spread, wearing the bracelet on one wrist. It triggers after a fast raise, within 25 degrees of the pose, held still for 700 milliseconds. Shaking the wrist stops it.">
 
-<img src="images/flockaveli-cover.jpg" width="260" alt="Album cover of Flockaveli by Waka Flocka Flame. He faces the camera with both hands raised beside his head, fingers spread.">
-
-*Cover of* Flockaveli *by Waka Flocka Flame (2010). Artwork belongs to its respective owners and is shown here for reference.*
+*For the uninitiated, this is the pose the device is designed to recognize. Comedic timing is a functional requirement.*
 
 The engineering requirements include gesture recognition, embedded audio playback, power management, and wearable hardware design.
 
