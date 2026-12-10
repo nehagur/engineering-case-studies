@@ -1,6 +1,6 @@
 # Engineering Case Studies
 
-I code in much the same way other people paint, write, or make music. It's a creative outlet for me, and most of my projects begin with a minor inconvenience, an inside joke, or an idea I can't quite leave alone.
+I consider programming a creative medium in much the same way I consider writing, painting, or music. Most of my projects begin with a minor inconvenience, an inside joke, or an idea I can't quite leave alone.
 
 They tend to end with considerably more infrastructure than originally anticipated.
 
