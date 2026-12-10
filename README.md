@@ -69,6 +69,16 @@ The Woe Street Journal is a private satirical newspaper where my friends and I d
 
 As founder, I maintain the infrastructure but enjoy no editorial immunity. I consider this a testament to the publication's independence.
 
+**A demonstration of editorial independence.** The publication's editor-in-chief routinely subjects its own founder to public ridicule. The following excerpt was published after I announced my intention to take LinkedIn more seriously.
+
+> *"Even the village idiot contemplates corporate mise en scène."*
+>
+> — Woeltaire, Editor-in-Chief
+
+<img src="images/woe-the-linkedin-conversion.png" width="420" alt="Newspaper clipping titled The LinkedIn Conversion. It reports that Edgar Allen Woe has announced a strategic life pivot to LinkedIn, requiring a professional headshot and a profile reboot, and concludes that there is dignity in trying to look competent, even if one must do so beneath fluorescent lighting.">
+
+*Excerpt from This Week in Woe, Issue No. 12, December 2026.*
+
 Unfortunately, independent journalism also requires database concurrency management, reliable notification delivery, and protection against automated login attacks.
 
 ### [The Waka Flocka Bracelet](case-studies/waka-flocka-bracelet.md)
