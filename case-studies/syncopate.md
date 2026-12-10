@@ -12,7 +12,7 @@
 
 ## Summary
 
-I prefer Spotify and my best friend uses Apple Music. We wanted a shared playlist without either of us switching, so I built the layer in between.
+I prefer Spotify and my best friend is forced to use Apple Music. We wanted a shared playlist without either of us switching, so I built the layer in between.
 
 Syncopate keeps separately owned playlists matched for a pair, or a group of up to five. Anyone can edit their own copy at any time, and no copy is the master. Copying tracks is easy. Safely inferring what changed across two APIs that disagree about identity, and sometimes return old data, is the actual project.
 
