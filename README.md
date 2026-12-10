@@ -1,10 +1,14 @@
 # Engineering Case Studies
 
-Most of my projects begin with a minor inconvenience, an inside joke, or an unwillingness to accept an existing solution. They tend to end with considerably more infrastructure than originally anticipated.
+I code in much the same way other people paint, write, or make music. It's a creative outlet for me, and most of my projects begin with a minor inconvenience, an inside joke, or an idea I can't quite leave alone.
+
+They tend to end with considerably more infrastructure than originally anticipated.
+
+Here are a few of them, along with the engineering decisions, failures, trade-offs, and lessons accumulated along the way.
 
 I mostly work on backend engineering, distributed systems and reliability, with occasional excursions into embedded systems for increasingly specific reasons.
 
-The product code lives in private repositories. This repo explains why I built each one the way I did, how it works, what broke, and what I'd change.
+The product code itself lives in private repositories.
 
 ## Start here
 
