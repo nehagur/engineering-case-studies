@@ -87,6 +87,12 @@ My best friend wanted to dress as Waka Flocka Flame for Halloween. We identified
 
 The proposed solution is a custom wearable that recognizes the *Flockaveli* album cover pose and automatically begins playing *No Hands*.
 
+For the uninitiated, this is the pose:
+
+<img src="images/flockaveli-cover.jpg" width="260" alt="Album cover of Flockaveli by Waka Flocka Flame. He faces the camera with both hands raised beside his head, fingers spread.">
+
+*Cover of* Flockaveli *by Waka Flocka Flame (2010). Artwork belongs to its respective owners and is shown here for reference.*
+
 The engineering requirements include gesture recognition, embedded audio playback, power management, and wearable hardware design.
 
 The product requirement is considerably simpler: the bit must land.
