@@ -53,7 +53,7 @@ Logs, hostnames and security details are left out or generalized where publishin
 
 ### [Syncopate](case-studies/syncopate.md)
 
-I love Spotify. My best friend is forced to use Apple Music. We wanted to have a collaborative playlist across platforms, but that wasn't possible. I made that possible.
+I love Spotify. My best friend is forced to use Apple Music. We wanted to have a collaborative playlist across platforms, but that wasn't possible.
 
 Rather than conceding, I spent several months building a fault-tolerant, multi-provider playlist synchronization engine.
 
