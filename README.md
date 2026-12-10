@@ -101,4 +101,4 @@ A small personal inconvenience became an exercise in resource-conscious API orch
 
 ---
 
-*Apparently, my love language is infrastructure.*
+*My best friend is both my muse and my primary enabler. Apparently, my love language is infrastructure.*
