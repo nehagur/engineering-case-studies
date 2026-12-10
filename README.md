@@ -87,10 +87,6 @@ My best friend wanted to dress as Waka Flocka Flame for Halloween. We identified
 
 The proposed solution is a custom wearable that recognizes the [*Flockaveli* album cover](https://en.wikipedia.org/wiki/Flockaveli) pose and automatically begins playing *No Hands*.
 
-<img src="images/trigger-pose.svg" width="600" alt="Diagram of the trigger pose: a figure with both hands raised beside the head, palms forward and fingers spread, wearing the bracelet on one wrist. It triggers after a fast raise, within 25 degrees of the pose, held still for 700 milliseconds. Shaking the wrist stops it.">
-
-*For the uninitiated, this is the pose the device is designed to recognize. Comedic timing is a functional requirement.*
-
 The engineering requirements include gesture recognition, embedded audio playback, power management, and wearable hardware design.
 
 The product requirement is considerably simpler: the bit must land.
