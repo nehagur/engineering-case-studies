@@ -53,11 +53,13 @@ Logs, hostnames and security details are left out or generalized where publishin
 
 ### [Syncopate](case-studies/syncopate.md)
 
-I love Spotify. My best friend is forced to use Apple Music. We both love sharing music, but neither of us was particularly inclined to switch platforms.
+I love Spotify. My best friend is forced to use Apple Music. We wanted to have a collaborative playlist across platforms, but that wasn't possible. I made that possible.
 
 Rather than conceding, I spent several months building a fault-tolerant, multi-provider playlist synchronization engine.
 
-In retrospect, switching platforms would have been considerably easier. Keeping two playlists in agreement now involves circuit breakers, post-write verification, AES-256 encryption, nine separate safeguards against data loss, and an incident assistant in Slack. The playlists are mostly just songs we like.
+In retrospect, switching platforms would have been considerably easier. Keeping two playlists in agreement now involves circuit breakers, post-write verification, AES-256-GCM encryption, nine separate safeguards against data loss, and an incident assistant in Slack.
+
+The playlists are mostly just songs we like.
 
 ### [Rendezvous](case-studies/rendezvous.md)
 
